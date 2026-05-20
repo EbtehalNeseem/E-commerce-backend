@@ -1,4 +1,4 @@
-# ShopHub Backend API
+# E-commerce Backend API
 
 A scalable and secure backend system for an eCommerce platform built using MongoDB, Node.js and Express.js.  
 The project provides RESTful APIs for handling authentication, product, order, and user operations

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,500;0,600&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: "Barlow Semi Condensed", sans-serif;   
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: auto;
+        }
+        img{
+            height: 100vh;            
+        }
+        .error{
+            display: flex;
+            flex-direction: column;
+        }
+        html{
+            font-size: 40px;
+        }
+        h1 , span{
+            color: red;
+        }
+    </style>
+  </head>
+  <body>
+        <div class="container">
+            <div class="error">
+            <h1>Uh ohhh! </h1>
+            <br>
+            <h3> Something went wrong. <br> <span> Error:</span> can't fetch data </h3>
+            </div>
+            <img src="../assets/shutterstock_479042983.jpg" alt="">
+        </div>
+
+  </body>
+</html>

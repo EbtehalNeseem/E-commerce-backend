@@ -1,0 +1,25 @@
+
+   // 3. Handle Mongoose ValidationError - extract individual field errors
+    if(error.name === "ValidationError") {
+        //Access the 'errors' object which contains each ValidatorError
+        const validationErrors = {}
+
+       // Loop through each field error
+        for (const field in error.errors) {
+            const fieldError = error.errors[field]
+
+           // You can access these values on each fieldError:
+           // fieldError.message  -> "category is required"
+          //  fieldError.kind     -> "required"
+           // fieldError.path     -> "category"
+           // fieldError.value    -> undefined (the invalid value submitted)
+          //  fieldError.properties -> { type: 'required', message: '...', path: '...' }
+
+            validationErrors[field] = {
+                message: fieldError.message
+            }
+        }
+
+        // Use AppError with errors attached
+        error = new AppError(400, "Validation Error", validationErrors)
+    }
